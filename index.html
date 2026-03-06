@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="en" class="h-full">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Furni - Modern Furniture Store</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+    rel="stylesheet">
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="h-full bg-gray-50 overflow-auto">
+  <div id="app" class="w-full min-h-full flex flex-col">
+    <nav id="navbar" class="hero-pattern sticky top-0 z-50" style="background-color: #3b5d50;">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center py-4"> <a href="#"
+            class="text-white text-2xl md:text-3xl font-bold" id="brand-name"> Furni<span class="opacity-40">.</span>
+          </a> <!-- Desktop Navigation -->
+          <div class="hidden md:flex items-center space-x-8"><a href="#home"
+              class="nav-link text-white opacity-100 font-medium active" data-page="home">Home</a> <a href="#shop"
+              class="nav-link text-white opacity-60 font-medium" data-page="shop">Shop</a> <a href="#about"
+              class="nav-link text-white opacity-60 font-medium" data-page="about">About Us</a> <a href="#services"
+              class="nav-link text-white opacity-60 font-medium" data-page="services">Services</a> <a href="#blog"
+              class="nav-link text-white opacity-60 font-medium" data-page="blog">Blog</a> <a href="#contact"
+              class="nav-link text-white opacity-60 font-medium" data-page="contact">Contact Us</a>
+          </div>
+          <div class="hidden md:flex items-center space-x-4"><a href="#"
+              class="text-white opacity-80 hover:opacity-100 transition-opacity"> <i class="fas fa-user text-lg"></i>
+            </a> <a href="#cart" class="text-white opacity-80 hover:opacity-100 transition-opacity relative"
+              data-page="cart"> <i class="fas fa-shopping-cart text-lg"></i> <span id="cart-count"
+                class="absolute -top-2 -right-2 bg-yellow-500 text-xs text-gray-900 rounded-full w-5 h-5 flex items-center justify-center font-bold">0</span>
+            </a>
+          </div> <button id="mobile-menu-btn" class="md:hidden text-white p-2"> <i
+              class="fas fa-bars text-xl burger-icon"></i> <i class="fas fa-times text-xl cross-icon"></i> </button>
+        </div>
+        <div id="mobile-menu" class="mobile-menu md:hidden">
+          <div class="py-4 space-y-3 border-t border-white/20"><a href="#home"
+              class="block text-white opacity-100 font-medium py-2" data-page="home">Home</a> <a href="#shop"
+              class="block text-white opacity-60 font-medium py-2" data-page="shop">Shop</a> <a href="#about"
+              class="block text-white opacity-60 font-medium py-2" data-page="about">About Us</a> <a href="#services"
+              class="block text-white opacity-60 font-medium py-2" data-page="services">Services</a> <a href="#blog"
+              class="block text-white opacity-60 font-medium py-2" data-page="blog">Blog</a> <a href="#contact"
+              class="block text-white opacity-60 font-medium py-2" data-page="contact">Contact Us</a>
+            <div class="flex items-center space-x-4 pt-3 border-t border-white/20"><a href="#"
+                class="text-white opacity-80"><i class="fas fa-user"></i></a> <a href="#cart"
+                class="text-white opacity-80" data-page="cart"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main class="flex-1">
+      <div id="page-home" class="page-content">
+        <section class="hero-pattern py-12 md:py-20" style="background-color: #3b5d50;">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-12">
+              <div class="lg:w-5/12 text-center lg:text-left">
+                <h1 id="hero-title"
+                  class="text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight mb-4 animate-fade-in-up">
+                  Modern Interior Design Studio</h1>
+                <p id="hero-subtitle" class="text-white/80 text-base md:text-lg mb-8 animate-fade-in-up delay-100">Donec
+                  vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate velit imperdiet
+                  dolor tempor tristique.</p>
+                <div
+                  class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-fade-in-up delay-200">
+                  <a href="#shop"
+                    class="btn-primary-custom inline-flex items-center justify-center px-8 py-4 bg-yellow-500 text-gray-900 font-semibold rounded-full hover:bg-yellow-400"
+                    data-page="shop"> Shop Now <i class="fas fa-arrow-right ml-2"></i> </a> <a href="#about"
+                    class="inline-flex items-center justify-center px-8 py-4 border-2 border-white text-white font-semibold rounded-full hover:bg-white hover:text-gray-900 transition-all"
+                    data-page="about"> Explore </a>
+                </div>
+              </div>
+              <img src="couch.png" alt="">
+            </div>
+          </div>
+        </section>
+
+        <section class="card-items">
+          <div class="item">
+            <img src="product-1.png" class="item alt="image">
+            <hr>
+            <div class="content">
+              <button class="text-center w-full bg-blue-700 px-8 rounded-2xl py-2 text-white font-bold shadow-2xl">Buy Naw</button>
+            </div>
+          </div>
+          <div class="item">
+            <img src="product-2.png" class="item alt="image">
+            <hr>
+            <div class="content">
+              <button class="text-center w-full bg-blue-700 px-8 rounded-2xl py-2 text-white font-bold shadow-2xl">Buy Naw</button>
+            </div>
+          </div>
+          <div class="item">
+            <img src="product-3.png" class="item alt="image">
+            <hr>
+            <div class="content">
+              <button class="text-center w-full bg-blue-700 px-8 rounded-2xl py-2 text-white font-bold shadow-2xl">Buy Naw</button>
+            </div>
+          </div>
+        </section>
+
+
+        <section class="py-16 md:py-24 bg-white">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+              <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Crafted with excellent material.</h2>
+              <p class="text-gray-600 max-w-2xl mx-auto">Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet
+                velit. Aliquam vulputate velit imperdiet dolor tempor tristique.</p>
+            </div>
+            <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            </div>
+          </div>
+        </section>
+        <section class="py-16 md:py-24" style="background-color: #f8f9fa;">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+              <div class="lg:w-1/2">
+                <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+                  <svg viewbox="0 0 600 400" class="w-full">
+                    <rect width="600" height="400" fill="#e8e0d0" />
+                    <rect x="50" y="100" width="200" height="250" rx="10" fill="#d4c8b8" />
+                    <rect x="70" y="120" width="160" height="200" rx="5" fill="#c9bba8" />
+                    <ellipse cx="400" cy="300" rx="80" ry="50" fill="#3b5d50" />
+                    <rect x="350" y="200" width="100" height="100" rx="15" fill="#3b5d50" />
+                    <rect x="340" y="300" width="20" height="50" rx="5" fill="#2d4a3e" />
+                    <rect x="440" y="300" width="20" height="50" rx="5" fill="#2d4a3e" />
+                    <rect x="520" y="150" width="10" height="200" fill="#8b7355" />
+                    <ellipse cx="525" cy="150" rx="40" ry="25" fill="#f5f0e8" />
+                  </svg>
+                </div>
+              </div>
+              <div class="lg:w-1/2">
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-8">Why Choose Us</h2>
+                <div class="space-y-6">
+                  <div class="flex gap-4">
+                    <div class="flex-shrink-0 w-16 h-16 rounded-full flex items-center justify-center"
+                      style="background-color: #3b5d50;"><i class="fas fa-truck text-white text-xl"></i>
+                    </div>
+                    <div>
+                      <h3 class="font-semibold text-gray-900 mb-1">Fast &amp; Free Shipping</h3>
+                      <p class="text-gray-600 text-sm">Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet
+                        velit.</p>
+                    </div>
+                  </div>
+                  <div class="flex gap-4">
+                    <div class="flex-shrink-0 w-16 h-16 rounded-full flex items-center justify-center"
+                      style="background-color: #3b5d50;"><i class="fas fa-shopping-bag text-white text-xl"></i>
+                    </div>
+                    <div>
+                      <h3 class="font-semibold text-gray-900 mb-1">Easy to Shop</h3>
+                      <p class="text-gray-600 text-sm">Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet
+                        velit.</p>
+                    </div>
+                  </div>
+                  <div class="flex gap-4">
+                    <div class="flex-shrink-0 w-16 h-16 rounded-full flex items-center justify-center"
+                      style="background-color: #3b5d50;"><i class="fas fa-headset text-white text-xl"></i>
+                    </div>
+                    <div>
+                      <h3 class="font-semibold text-gray-900 mb-1">24/7 Support</h3>
+                      <p class="text-gray-600 text-sm">Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet
+                        velit.</p>
+                    </div>
+                  </div>
+                  <div class="flex gap-4">
+                    <div class="flex-shrink-0 w-16 h-16 rounded-full flex items-center justify-center"
+                      style="background-color: #3b5d50;"><i class="fas fa-undo text-white text-xl"></i>
+                    </div>
+                    <div>
+                      <h3 class="font-semibold text-gray-900 mb-1">Hassle Free Returns</h3>
+                      <p class="text-gray-600 text-sm">Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet
+                        velit.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="py-16 md:py-24 bg-white">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+              <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Testimonials</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <div class="testimonial-card bg-gray-50 p-8 rounded-2xl">
+                <div class="flex items-center gap-4 mb-6">
+                  <div class="w-16 h-16 rounded-full flex items-center justify-center text-white text-xl font-bold"
+                    style="background-color: #3b5d50;">
+                    MJ
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-gray-900">Maria Jones</h4>
+                    <p class="text-gray-500 text-sm">CEO, Co-Founder</p>
+                  </div>
+                </div>
+                <p class="text-gray-600 italic">"Far far away, behind the word mountains, far from the countries Vokalia
+                  and Consonantia, there live the blind texts."</p>
+              </div>
+              <div class="testimonial-card bg-gray-50 p-8 rounded-2xl">
+                <div class="flex items-center gap-4 mb-6">
+                  <div class="w-16 h-16 rounded-full flex items-center justify-center text-white text-xl font-bold"
+                    style="background-color: #3b5d50;">
+                    JK
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-gray-900">John Kane</h4>
+                    <p class="text-gray-500 text-sm">Designer</p>
+                  </div>
+                </div>
+                <p class="text-gray-600 italic">"Far far away, behind the word mountains, far from the countries Vokalia
+                  and Consonantia, there live the blind texts."</p>
+              </div>
+              <div class="testimonial-card bg-gray-50 p-8 rounded-2xl">
+                <div class="flex items-center gap-4 mb-6">
+                  <div class="w-16 h-16 rounded-full flex items-center justify-center text-white text-xl font-bold"
+                    style="background-color: #3b5d50;">
+                    SD
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-gray-900">Sarah Davis</h4>
+                    <p class="text-gray-500 text-sm">Customer</p>
+                  </div>
+                </div>
+                <p class="text-gray-600 italic">"Far far away, behind the word mountains, far from the countries Vokalia
+                  and Consonantia, there live the blind texts."</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+      <div id="page-shop" class="page-content hidden">
+        <section class="hero-pattern py-12 md:py-20" style="background-color: #3b5d50;">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-12">
+              <div class="lg:w-5/12 text-center lg:text-left">
+                <h1 id="hero-title"
+                  class="text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight mb-4 animate-fade-in-up">
+                  Modern Interior Design Studio</h1>
+                <p id="hero-subtitle" class="text-white/80 text-base md:text-lg mb-8 animate-fade-in-up delay-100">Donec
+                  vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate velit imperdiet
+                  dolor tempor tristique.</p>
+                <div
+                  class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-fade-in-up delay-200">
+                  <a href="#shop"
+                    class="btn-primary-custom inline-flex items-center justify-center px-8 py-4 bg-yellow-500 text-gray-900 font-semibold rounded-full hover:bg-yellow-400"
+                    data-page="shop"> Shop Now <i class="fas fa-arrow-right ml-2"></i> </a> <a href="#about"
+                    class="inline-flex items-center justify-center px-8 py-4 border-2 border-white text-white font-semibold rounded-full hover:bg-white hover:text-gray-900 transition-all"
+                    data-page="about"> Explore </a>
+                </div>
+              </div>
+              <img src="couch.png" alt="">
+            </div>
+          </div>
+        </section>
+        <section class="py-16 md:py-24 bg-white">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+              <h1 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Shop</h1>
+              <p class="text-gray-600">Browse our collection of modern furniture</p>
+            </div>
+            <div class="flex flex-wrap gap-4 justify-center mb-12"><button
+                class="filter-btn px-6 py-2 rounded-full font-medium transition-all active"
+                style="background-color: #3b5d50; color: white;" data-filter="all">All</button> <button
+                class="filter-btn px-6 py-2 rounded-full font-medium bg-gray-200 text-gray-700 hover:bg-gray-300 transition-all"
+                data-filter="chair">Chairs</button> <button
+                class="filter-btn px-6 py-2 rounded-full font-medium bg-gray-200 text-gray-700 hover:bg-gray-300 transition-all"
+                data-filter="sofa">Sofas</button> <button
+                class="filter-btn px-6 py-2 rounded-full font-medium bg-gray-200 text-gray-700 hover:bg-gray-300 transition-all"
+                data-filter="table">Tables</button> <button
+                class="filter-btn px-6 py-2 rounded-full font-medium bg-gray-200 text-gray-700 hover:bg-gray-300 transition-all"
+                data-filter="lamp">Lamps</button>
+            </div>
+            <div id="shop-products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            </div>
+          </div>
+        </section>
+      </div>
+
+
+
+
+
+
+
+      <div id="page-about" class="page-content hidden">
+
+        <section class="hero-pattern py-12 md:py-20" style="background-color: #3b5d50;">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-12">
+              <div class="lg:w-5/12 text-center lg:text-left">
+                <h1 id="hero-title"
+                  class="text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight mb-4 animate-fade-in-up">
+                  Modern Interior Design Studio</h1>ر
+                <p id="hero-subtitle" class="text-white/80 text-base md:text-lg mb-8 animate-fade-in-up delay-100">Donec
+                  vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate velit imperdiet
+                  dolor tempor tristique.</p>
+                <div
+                  class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-fade-in-up delay-200">
+                  <a href="#shop"
+                    class="btn-primary-custom inline-flex items-center justify-center px-8 py-4 bg-yellow-500 text-gray-900 font-semibold rounded-full hover:bg-yellow-400"
+                    data-page="shop"> Shop Now <i class="fas fa-arrow-right ml-2"></i> </a> <a href="#about"
+                    class="inline-flex items-center justify-center px-8 py-4 border-2 border-white text-white font-semibold rounded-full hover:bg-white hover:text-gray-900 transition-all"
+                    data-page="about"> Explore </a>
+                </div>
+              </div>
+              <img src="couch.png" alt="">
+            </div>
+          </div>
+        </section>
+        <section class="py-16 md:py-24 bg-white">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+              <h1 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">About Us</h1>
+              <p class="text-gray-600 max-w-2xl mx-auto">Learn more about our story and mission</p>
+            </div>
+            <div class="flex flex-col lg:flex-row items-center gap-12 mb-16">
+              <div class="lg:w-1/2">
+                <svg viewbox="0 0 500 400" class="w-full max-w-md mx-auto rounded-2xl shadow-lg">
+                  <rect width="500" height="400" fill="#e8e0d0" />
+                  <rect x="50" y="50" width="180" height="300" rx="10" fill="#3b5d50" />
+                  <rect x="270" y="100" width="180" height="250" rx="10" fill="#c9bba8" />
+                  <circle cx="340" cy="200" r="40" fill="#f5f0e8" />
+                  <rect x="100" y="150" width="80" height="100" rx="5" fill="#f5f0e8" />
+                </svg>
+              </div>
+              <div class="lg:w-1/2">
+                <h2 class="text-2xl font-bold text-gray-900 mb-4">We are Furni</h2>
+                <p class="text-gray-600 mb-4">Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit.
+                  Aliquam
+                  vulputate velit imperdiet dolor tempor tristique. Pellentesque habitant morbi tristique senectus et
+                  netus
+                  et malesuada fames ac turpis egestas.</p>
+                <p class="text-gray-600 mb-6">Integer fremdiet est non lacus bibendum, id sagittis velit venenatis.
+                  Donec
+                  ultricies, sapien vitae dignissim consequat, velit purus luctus risus, ac hendrerit ligula mauris quis
+                  risus.</p>
+                <div class="grid grid-cols-2 gap-6">
+                  <div class="text-center p-4 bg-gray-50 rounded-xl">
+                    <div class="text-3xl font-bold" style="color: #3b5d50;">
+                      12+
+                    </div>
+                    <div class="text-gray-600 text-sm">
+                      Years Experience
+                    </div>
+                  </div>
+                  <div class="text-center p-4 bg-gray-50 rounded-xl">
+                    <div class="text-3xl font-bold" style="color: #3b5d50;">
+                      500+
+                    </div>
+                    <div class="text-gray-600 text-sm">
+                      Happy Clients
+                    </div>
+                  </div>
+                  <div class="text-center p-4 bg-gray-50 rounded-xl">
+                    <div class="text-3xl font-bold" style="color: #3b5d50;">
+                      1000+
+                    </div>
+                    <div class="text-gray-600 text-sm">
+                      Products
+                    </div>
+                  </div>
+                  <div class="text-center p-4 bg-gray-50 rounded-xl">
+                    <div class="text-3xl font-bold" style="color: #3b5d50;">
+                      24/7
+                    </div>
+                    <div class="text-gray-600 text-sm">
+                      Support
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="text-center mb-12">
+              <h2 class="text-2xl font-bold text-gray-900 mb-4">Our Team</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+              <div class="text-center">
+                <img src="person-1.jpg" alt="persone" class="w-32 h-32 mx-auto rounded-full flex items-center justify-center text-white text-3xl font-bold mb-4" style="background-color: #3b5d50;">
+                <h4 class="font-semibold text-gray-900">Lawson Freeman</h4>
+                <p class="text-gray-500 text-sm">CEO, Founder</p>
+              </div>
+              <div class="text-center">
+                <img src="person_2.jpg" alt="persone" class="w-32 h-32 mx-auto rounded-full flex items-center justify-center text-white text-3xl font-bold mb-4" style="background-color: #3b5d50;">
+                <h4 class="font-semibold text-gray-900">Jeremy Walker</h4>
+                <p class="text-gray-500 text-sm">Designer</p>
+              </div>
+              <div class="text-center">
+                <img src="person_3.jpg" alt="persone" class="w-32 h-32 mx-auto rounded-full flex items-center justify-center text-white text-3xl font-bold mb-4" style="background-color: #3b5d50;">
+                <h4 class="font-semibold text-gray-900">Patrik Green</h4>
+                <p class="text-gray-500 text-sm">Marketing</p>
+              </div>
+              <div class="text-center">
+                <img src="person_4.jpg" alt="persone" class="w-32 h-32 mx-auto rounded-full flex items-center justify-center text-white text-3xl font-bold mb-4" style="background-color: #3b5d50;">
+                <h4 class="font-semibold text-gray-900">Kathryn Smith</h4>
+                <p class="text-gray-500 text-sm">Customer Support</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+      <div id="page-services" class="page-content hidden">
+        <section class="hero-pattern py-12 md:py-20" style="background-color: #3b5d50;">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-12">
+              <div class="lg:w-5/12 text-center lg:text-left">
+                <h1 id="hero-title"
+                  class="text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight mb-4 animate-fade-in-up">
+                  Modern Interior Design Studio</h1>
+                <p id="hero-subtitle" class="text-white/80 text-base md:text-lg mb-8 animate-fade-in-up delay-100">Donec
+                  vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate velit imperdiet
+                  dolor tempor tristique.</p>
+                <div
+                  class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-fade-in-up delay-200">
+                  <a href="#shop"
+                    class="btn-primary-custom inline-flex items-center justify-center px-8 py-4 bg-yellow-500 text-gray-900 font-semibold rounded-full hover:bg-yellow-400"
+                    data-page="shop"> Shop Now <i class="fas fa-arrow-right ml-2"></i> </a> <a href="#about"
+                    class="inline-flex items-center justify-center px-8 py-4 border-2 border-white text-white font-semibold rounded-full hover:bg-white hover:text-gray-900 transition-all"
+                    data-page="about"> Explore </a>
+                </div>
+              </div>
+              <img src="couch.png" alt="">
+            </div>
+          </div>
+        </section>
+        <section class="py-16 md:py-24 bg-white">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+              <h1 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Our Services</h1>
+              <p class="text-gray-600 max-w-2xl mx-auto">We offer a wide range of services to help you create your
+                perfect
+                space</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              <div class="text-center p-8 bg-gray-50 rounded-2xl hover:shadow-lg transition-shadow">
+                <div class="w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-6"
+                  style="background-color: #3b5d50;"><i class="fas fa-truck text-white text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-3">Fast &amp; Free Shipping</h3>
+                <p class="text-gray-600">Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam
+                  vulputate.</p>
+              </div>
+              <div class="text-center p-8 bg-gray-50 rounded-2xl hover:shadow-lg transition-shadow">
+                <div class="w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-6"
+                  style="background-color: #3b5d50;"><i class="fas fa-couch text-white text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-3">Interior Design</h3>
+                <p class="text-gray-600">Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam
+                  vulputate.</p>
+              </div>
+              <div class="text-center p-8 bg-gray-50 rounded-2xl hover:shadow-lg transition-shadow">
+                <div class="w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-6"
+                  style="background-color: #3b5d50;"><i class="fas fa-tools text-white text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-3">Assembly Service</h3>
+                <p class="text-gray-600">Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam
+                  vulputate.</p>
+              </div>
+              <div class="text-center p-8 bg-gray-50 rounded-2xl hover:shadow-lg transition-shadow">
+                <div class="w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-6"
+                  style="background-color: #3b5d50;"><i class="fas fa-undo text-white text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-3">Easy Returns</h3>
+                <p class="text-gray-600">Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam
+                  vulputate.</p>
+              </div>
+              <div class="text-center p-8 bg-gray-50 rounded-2xl hover:shadow-lg transition-shadow">
+                <div class="w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-6"
+                  style="background-color: #3b5d50;"><i class="fas fa-headset text-white text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-3">24/7 Support</h3>
+                <p class="text-gray-600">Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam
+                  vulputate.</p>
+              </div>
+              <div class="text-center p-8 bg-gray-50 rounded-2xl hover:shadow-lg transition-shadow">
+                <div class="w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-6"
+                  style="background-color: #3b5d50;"><i class="fas fa-paint-roller text-white text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-3">Custom Finishes</h3>
+                <p class="text-gray-600">Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam
+                  vulputate.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+      <div id="page-blog" class="page-content hidden">
+        <section class="hero-pattern py-12 md:py-20" style="background-color: #3b5d50;">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-12">
+              <div class="lg:w-5/12 text-center lg:text-left">
+                <h1 id="hero-title"
+                  class="text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight mb-4 animate-fade-in-up">
+                  Modern Interior Design Studio</h1>
+                <p id="hero-subtitle" class="text-white/80 text-base md:text-lg mb-8 animate-fade-in-up delay-100">Donec
+                  vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate velit imperdiet
+                  dolor tempor tristique.</p>
+                <div
+                  class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-fade-in-up delay-200">
+                  <a href="#shop"
+                    class="btn-primary-custom inline-flex items-center justify-center px-8 py-4 bg-yellow-500 text-gray-900 font-semibold rounded-full hover:bg-yellow-400"
+                    data-page="shop"> Shop Now <i class="fas fa-arrow-right ml-2"></i> </a> <a href="#about"
+                    class="inline-flex items-center justify-center px-8 py-4 border-2 border-white text-white font-semibold rounded-full hover:bg-white hover:text-gray-900 transition-all"
+                    data-page="about"> Explore </a>
+                </div>
+              </div>
+              <img src="couch.png" alt="">
+            </div>
+          </div>
+        </section>
+        <section class="py-16 md:py-24 bg-white">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+              <h1 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Blog</h1>
+              <p class="text-gray-600 max-w-2xl mx-auto">Read our latest articles and news</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              <article class="bg-gray-50 rounded-2xl overflow-hidden hover:shadow-lg transition-shadow">
+                <div class="h-48 flex items-center justify-center" style="background-color: #3b5d50;"><i
+                    class="fas fa-couch text-white text-5xl"></i>
+                </div>
+                <div class="p-6">
+                  <div class="text-sm text-gray-500 mb-2">
+                    Dec 19, 2024
+                  </div>
+                  <h3 class="text-lg font-semibold text-gray-900 mb-2">First Time Home Owner Ideas</h3>
+                  <p class="text-gray-600 text-sm mb-4">Far far away, behind the word mountains, far from the
+                    countries...
+                  </p><a href="#" class="font-medium hover:underline" style="color: #3b5d50;">Read More →</a>
+                </div>
+              </article>
+              <article class="bg-gray-50 rounded-2xl overflow-hidden hover:shadow-lg transition-shadow">
+                <div class="h-48 flex items-center justify-center" style="background-color: #c9bba8;"><i
+                    class="fas fa-chair text-white text-5xl"></i>
+                </div>
+                <div class="p-6">
+                  <div class="text-sm text-gray-500 mb-2">
+                    Dec 18, 2024
+                  </div>
+                  <h3 class="text-lg font-semibold text-gray-900 mb-2">How To Keep Your Furniture Clean</h3>
+                  <p class="text-gray-600 text-sm mb-4">Far far away, behind the word mountains, far from the
+                    countries...
+                  </p><a href="#" class="font-medium hover:underline" style="color: #3b5d50;">Read More →</a>
+                </div>
+              </article>
+              <article class="bg-gray-50 rounded-2xl overflow-hidden hover:shadow-lg transition-shadow">
+                <div class="h-48 flex items-center justify-center" style="background-color: #8b7355;"><i
+                    class="fas fa-lightbulb text-white text-5xl"></i>
+                </div>
+                <div class="p-6">
+                  <div class="text-sm text-gray-500 mb-2">
+                    Dec 17, 2024
+                  </div>
+                  <h3 class="text-lg font-semibold text-gray-900 mb-2">Small Space Furniture Ideas</h3>
+                  <p class="text-gray-600 text-sm mb-4">Far far away, behind the word mountains, far from the
+                    countries...
+                  </p><a href="#" class="font-medium hover:underline" style="color: #3b5d50;">Read More →</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </div>
+      <div id="page-contact" class="page-content hidden">
+        <section class="hero-pattern py-12 md:py-20" style="background-color: #3b5d50;">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-12">
+              <div class="lg:w-5/12 text-center lg:text-left">
+                <h1 id="hero-title"
+                  class="text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight mb-4 animate-fade-in-up">
+                  Modern Interior Design Studio</h1>
+                <p id="hero-subtitle" class="text-white/80 text-base md:text-lg mb-8 animate-fade-in-up delay-100">Donec
+                  vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate velit imperdiet
+                  dolor tempor tristique.</p>
+                <div
+                  class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-fade-in-up delay-200">
+                  <a href="#shop"
+                    class="btn-primary-custom inline-flex items-center justify-center px-8 py-4 bg-yellow-500 text-gray-900 font-semibold rounded-full hover:bg-yellow-400"
+                    data-page="shop"> Shop Now <i class="fas fa-arrow-right ml-2"></i> </a> <a href="#about"
+                    class="inline-flex items-center justify-center px-8 py-4 border-2 border-white text-white font-semibold rounded-full hover:bg-white hover:text-gray-900 transition-all"
+                    data-page="about"> Explore </a>
+                </div>
+              </div>
+              <img src="couch.png" alt="">
+            </div>
+          </div>
+        </section>
+        <section class="py-16 md:py-24 bg-white">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+              <h1 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Contact Us</h1>
+              <p class="text-gray-600 max-w-2xl mx-auto">Get in touch with us for any questions or inquiries</p>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-12">
+              <div class="lg:w-1/2">
+                <form action="mailto:ah.wa.ah12@gmail.com" id="contact-form" class="space-y-6">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div><label for="first-name" class="block text-sm font-medium text-gray-700 mb-2">First Name</label>
+                      <input type="text" id="first-name" name="first-name"
+                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent outline-none transition-all"
+                        required>
+                    </div>
+                    <div><label for="last-name" class="block text-sm font-medium text-gray-700 mb-2">Last Name</label>
+                      <input type="text" id="last-name" name="last-name"
+                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent outline-none transition-all"
+                        required>
+                    </div>
+                  </div>
+                  <div><label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email</label> <input
+                      type="email" id="email" name="email"
+                      class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent outline-none transition-all"
+                      required>
+                  </div>
+                  <div><label for="message" class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                    <textarea id="message" name="message" rows="5"
+                      class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent outline-none transition-all resize-none"
+                      required></textarea>
+                  </div><button type="submit"
+                    class="btn-primary-custom w-full sm:w-auto px-8 py-4 text-white font-semibold rounded-lg transition-all"
+                    style="background-color: #3b5d50;"> Send Message </button>
+                </form>
+                <div id="form-success" class="hidden mt-6 p-4 bg-green-100 text-green-700 rounded-lg"><i
+                    class="fas fa-check-circle mr-2"></i>Thank you! Your message sent successfully.
+                </div>
+              </div>
+              <div class="lg:w-1/2">
+                <div class="space-y-6">
+                  <div class="flex gap-4">
+                    <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center"
+                      style="background-color: #3b5d50;color: white;"><i class="fas fa-map-marker-alt text-white"></i>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-gray-900">Address</h4>
+                      <p class="text-gray-600">Minya, Samalout</p>
+                    </div>
+                  </div>
+                  <div class="flex gap-4">
+                    <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center"
+                      style="background-color: #3b5d50;"><i class="fas fa-envelope text-white"></i>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-gray-900">Email</h4>
+                      <p class="text-gray-600">ah.wa.ah12@gmail.com</p>
+                    </div>
+                  </div>
+                  <div class="flex gap-4">
+                    <div class="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center"
+                      style="background-color: #3b5d50;"><i class="fas fa-phone text-white"></i>
+                    </div>
+                    <div>
+                      <h4 class="font-semibold text-gray-900">Phone</h4>
+                      <p class="text-gray-600">+10 23046551</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="mt-8 h-64 rounded-2xl overflow-hidden bg-gray-200 flex items-center justify-center">
+                  <div class="text-center"><i class="fas fa-map text-4xl text-gray-400 mb-2"></i>
+                    <p class="text-gray-500">Minya Samalout</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+      <div id="page-cart" class="page-content hidden">
+        <section class="hero-pattern py-12 md:py-20" style="background-color: #3b5d50;">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-12">
+              <div class="lg:w-5/12 text-center lg:text-left">
+                <h1 id="hero-title"
+                  class="text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight mb-4 animate-fade-in-up">
+                  Modern Interior Design Studio</h1>
+                <p id="hero-subtitle" class="text-white/80 text-base md:text-lg mb-8 animate-fade-in-up delay-100">Donec
+                  vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate velit imperdiet
+                  dolor tempor tristique.</p>
+                <div
+                  class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-fade-in-up delay-200">
+                  <a href="#shop"
+                    class="btn-primary-custom inline-flex items-center justify-center px-8 py-4 bg-yellow-500 text-gray-900 font-semibold rounded-full hover:bg-yellow-400"
+                    data-page="shop"> Shop Now <i class="fas fa-arrow-right ml-2"></i> </a> <a href="#about"
+                    class="inline-flex items-center justify-center px-8 py-4 border-2 border-white text-white font-semibold rounded-full hover:bg-white hover:text-gray-900 transition-all"
+                    data-page="about"> Explore </a>
+                </div>
+              </div>
+              <img src="couch.png" alt="">
+            </div>
+          </div>
+        </section>
+        <section class="py-16 md:py-24 bg-white">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+              <h1 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Shopping Cart</h1>
+            </div>
+            <div id="cart-empty" class="text-center py-16"><i
+                class="fas fa-shopping-cart text-6xl text-gray-300 mb-4"></i>
+              <p class="text-gray-600 text-lg mb-6">Your cart is empty</p><a href="#shop"
+                class="btn-primary-custom inline-flex items-center px-8 py-4 text-white font-semibold rounded-lg"
+                style="background-color: #3b5d50;" data-page="shop"> Continue Shopping </a>
+            </div>
+            <div id="cart-content" class="hidden">
+              <div class="bg-gray-50 rounded-2xl overflow-hidden mb-8">
+                <div class="hidden md:grid grid-cols-5 gap-4 p-4 bg-gray-100 font-semibold text-gray-700">
+                  <div class="col-span-2">
+                    Product
+                  </div>
+                  <div class="text-center">
+                    Price
+                  </div>
+                  <div class="text-center">
+                    Quantity
+                  </div>
+                  <div class="text-right">
+                    Total
+                  </div>
+                </div>
+                <div id="cart-items" class="divide-y divide-gray-200"><!-- Cart items will be rendered here -->
+                </div>
+              </div>
+              <div class="flex flex-col lg:flex-row justify-between gap-8">
+                <div class="lg:w-1/2"><label for="coupon" class="block text-sm font-medium text-gray-700 mb-2">Coupon
+                    Code</label>
+                  <div class="flex gap-4"><input type="text" id="coupon" placeholder="Enter Coupon"
+                      class="flex-1 px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent outline-none">
+                    <button
+                      class="px-6 py-3 bg-gray-800 text-white font-medium rounded-lg hover:bg-gray-700 transition-colors">Apply</button>
+                  </div>
+                </div>
+                <div class="lg:w-1/3 bg-gray-50 p-6 rounded-2xl">
+                  <h3 class="text-xl font-semibold text-gray-900 mb-4">Cart Total</h3>
+                  <div class="space-y-3 mb-6">
+                    <div class="flex justify-between"><span class="text-gray-600">Subtotal</span> <span
+                        id="cart-subtotal" class="font-medium">$0.00</span>
+                    </div>
+                    <div class="flex justify-between"><span class="text-gray-600">Shipping</span> <span
+                        class="font-medium">Free</span>
+                    </div>
+                    <div class="border-t pt-3 flex justify-between"><span
+                        class="font-semibold text-gray-900">Total</span>
+                      <span id="cart-total" class="font-bold text-lg" style="color: #3b5d50;">$0.00</span>
+                    </div>
+                  </div><button id="checkout-btn"
+                    class="w-full py-4 text-white font-semibold rounded-lg transition-all hover:opacity-90"
+                    style="background-color: #3b5d50;"> Proceed to Checkout </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer style="background-color: #3b5d50;">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+          <div>
+            <h3 class="text-white text-2xl font-bold mb-6">Furni<span class="opacity-40">.</span></h3>
+            <div class="flex gap-4"><a href="#"
+                class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-white/20 transition-colors">
+                <i class="fab fa-facebook-f"></i> </a> <a href="#"
+                class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-white/20 transition-colors">
+                <i class="fab fa-twitter"></i> </a> <a href="#"
+                class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-white/20 transition-colors">
+                <i class="fab fa-instagram"></i> </a> <a href="#"
+                class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-white/20 transition-colors">
+                <i class="fab fa-linkedin-in"></i> </a>
+            </div>
+          </div>
+          <div>
+            <h4 class="text-white font-semibold mb-6">Quick Links</h4>
+            <ul class="space-y-3">
+              <li><a href="#about" class="footer-link text-white/70 hover:text-white transition-colors"
+                  data-page="about">About Us</a></li>
+              <li><a href="#services" class="footer-link text-white/70 hover:text-white transition-colors"
+                  data-page="services">Services</a></li>
+              <li><a href="#blog" class="footer-link text-white/70 hover:text-white transition-colors"
+                  data-page="blog">Blog</a></li>
+              <li><a href="#contact" class="footer-link text-white/70 hover:text-white transition-colors"
+                  data-page="contact">Contact Us</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="text-white font-semibold mb-6">Support</h4>
+            <ul class="space-y-3">
+              <li><a href="#" class="footer-link text-white/70 hover:text-white transition-colors">Help Center</a></li>
+              <li><a href="#" class="footer-link text-white/70 hover:text-white transition-colors">FAQs</a></li>
+              <li><a href="#" class="footer-link text-white/70 hover:text-white transition-colors">Privacy Policy</a>
+              </li>
+              <li><a href="#" class="footer-link text-white/70 hover:text-white transition-colors">Terms &amp;
+                  Conditions</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="text-white font-semibold mb-6">Newsletter</h4>
+            <p class="text-white/70 mb-4">Subscribe to our newsletter for updates and exclusive offers.</p>
+            <form id="newsletter-form" class="flex"><input type="email" placeholder="Enter your email"
+                class="flex-1 px-4 py-3 rounded-l-lg border-0 outline-none text-gray-900"> <button type="submit"
+                class="px-4 py-3 bg-yellow-500 text-gray-900 font-semibold rounded-r-lg hover:bg-yellow-400 transition-colors">
+                <i class="fas fa-paper-plane"></i> </button>
+            </form>
+          </div>
+        </div>
+        <div class="border-t border-white/20 mt-12 pt-8 text-center">
+          <p class="text-white/60">&copy; Made With ❤️ By Ahmed Walid</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
